@@ -1,0 +1,498 @@
+
+/* Class = "UILabel"; text = "or"; ObjectID = "00e-jK-hMp"; */
+"00e-jK-hMp.text" = "or";
+
+/* Class = "UILabel"; text = "Ship On Time"; ObjectID = "0VC-sK-QKO"; */
+"0VC-sK-QKO.text" = "Ship On Time";
+
+/* Class = "UIButton"; normalTitle = "GO LIVE"; ObjectID = "1dT-Ec-Tj4"; */
+"1dT-Ec-Tj4.normalTitle" = "GO LIVE";
+
+/* Class = "UILabel"; text = "All Products"; ObjectID = "1s1-nj-1Aq"; */
+"1s1-nj-1Aq.text" = "All Products";
+
+/* Class = "UILabel"; text = "Live"; ObjectID = "28C-Rh-vK6"; */
+"28C-Rh-vK6.text" = "Live";
+
+/* Class = "UILabel"; text = "Welcome Back"; ObjectID = "2n8-nn-k6d"; */
+"2n8-nn-k6d.text" = "Welcome Back";
+
+/* Class = "UITextField"; placeholder = "Password"; ObjectID = "2rW-SM-d2g"; */
+"2rW-SM-d2g.placeholder" = "Password";
+
+/* Class = "UILabel"; text = "Connect Facbook:"; ObjectID = "2tX-LK-WBs"; */
+"2tX-LK-WBs.text" = "Connect Facbook:";
+
+/* Class = "UILabel"; text = "Description"; ObjectID = "2vO-K0-TXh"; */
+"2vO-K0-TXh.text" = "Description";
+
+/* Class = "UIButton"; normalTitle = "Change language"; ObjectID = "3sb-Xe-aLe"; */
+"3sb-Xe-aLe.normalTitle" = "Change language";
+
+/* Class = "UILabel"; text = "Live"; ObjectID = "4bc-Gf-0KJ"; */
+"4bc-Gf-0KJ.text" = "Live";
+
+/* Class = "UILabel"; text = "Testing Product"; ObjectID = "4zc-xJ-EtZ"; */
+"4zc-xJ-EtZ.text" = "Testing Product";
+
+/* Class = "UIButton"; normalTitle = "SELECT PRODUCTS"; ObjectID = "5Mh-LQ-U5w"; */
+"5Mh-LQ-U5w.normalTitle" = "SELECT PRODUCTS";
+
+/* Class = "UIButton"; normalTitle = "Terms And Conditions"; ObjectID = "5aW-AD-rPJ"; */
+"5aW-AD-rPJ.normalTitle" = "Terms And Conditions";
+
+/* Class = "UIButton"; normalTitle = "+ Add New Product"; ObjectID = "5gH-1J-1Au"; */
+"5gH-1J-1Au.normalTitle" = "+ Add New Product";
+
+/* Class = "UIViewController"; title = "HomeController"; ObjectID = "5ui-Cv-hS8"; */
+"5ui-Cv-hS8.title" = "HomeController";
+
+/* Class = "UILabel"; text = "univarsal USB Port"; ObjectID = "7LW-Nl-C01"; */
+"7LW-Nl-C01.text" = "univarsal USB Port";
+
+/* Class = "UILabel"; text = "Just enter your email addresss, if your email is registered with us we will send you a link to reset your password."; ObjectID = "7gR-sc-kTV"; */
+"7gR-sc-kTV.text" = "Just enter your email addresss, if your email is registered with us we will send you a link to reset your password.";
+
+/* Class = "UIButton"; normalTitle = "VIEW ALL"; ObjectID = "81h-pH-lqT"; */
+"81h-pH-lqT.normalTitle" = "VIEW ALL";
+
+/* Class = "UIButton"; normalTitle = "SELECT PRODUCTS"; ObjectID = "8Zs-gy-urh"; */
+"8Zs-gy-urh.normalTitle" = "SELECT PRODUCTS";
+
+/* Class = "UITextField"; placeholder = "Enter Video Title"; ObjectID = "9Nv-WQ-kV3"; */
+"9Nv-WQ-kV3.placeholder" = "Enter Video Title";
+
+/* Class = "UIButton"; normalTitle = "GO LIVE"; ObjectID = "ASx-sm-8a9"; */
+"ASx-sm-8a9.normalTitle" = "GO LIVE";
+
+/* Class = "UIButton"; configuration.title = "Login"; ObjectID = "Aze-UX-NxF"; */
+"Aze-UX-NxF.configuration.title" = "Login";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Aze-UX-NxF"; */
+"Aze-UX-NxF.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Select Video Thumbnail"; ObjectID = "B9t-6s-eXC"; */
+"B9t-6s-eXC.text" = "Select Video Thumbnail";
+
+/* Class = "UILabel"; text = "Home."; ObjectID = "Bdk-WF-lH0"; */
+"Bdk-WF-lH0.text" = "Home.";
+
+/* Class = "UILabel"; text = "All Orders"; ObjectID = "CAV-xV-KLN"; */
+"CAV-xV-KLN.text" = "All Orders";
+
+/* Class = "UILabel"; text = "Bulk Upload Template"; ObjectID = "CDF-Jz-8aZ"; */
+"CDF-Jz-8aZ.text" = "Bulk Upload Template";
+
+/* Class = "UITextField"; placeholder = "Enter Video Description"; ObjectID = "CHA-Yl-2pD"; */
+"CHA-Yl-2pD.placeholder" = "Enter Video Description";
+
+/* Class = "UITextField"; placeholder = "+92"; ObjectID = "CMg-YL-mHm"; */
+"CMg-YL-mHm.placeholder" = "+92";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "DEB-Bd-Img"; */
+"DEB-Bd-Img.text" = "Title";
+
+/* Class = "UIButton"; configuration.title = "Next"; ObjectID = "DQr-Rx-vdC"; */
+"DQr-Rx-vdC.configuration.title" = "Next";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "DQr-Rx-vdC"; */
+"DQr-Rx-vdC.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "0.0"; ObjectID = "Dnv-pc-IrP"; */
+"Dnv-pc-IrP.text" = "0.0";
+
+/* Class = "UILabel"; text = "Description"; ObjectID = "EGc-EK-xCj"; */
+"EGc-EK-xCj.text" = "Description";
+
+/* Class = "UILabel"; text = "Version Name 4.5.0"; ObjectID = "EcN-1o-pT9"; */
+"EcN-1o-pT9.text" = "Version Name 4.5.0";
+
+/* Class = "UILabel"; text = "PKR 100 Delivery Charges"; ObjectID = "EfZ-ye-PwM"; */
+"EfZ-ye-PwM.text" = "PKR 100 Delivery Charges";
+
+/* Class = "UILabel"; text = "Forget Password"; ObjectID = "Egi-pk-oze"; */
+"Egi-pk-oze.text" = "Forget Password";
+
+/* Class = "UIButton"; normalTitle = "Logout"; ObjectID = "Ei8-O1-o53"; */
+"Ei8-O1-o53.normalTitle" = "Logout";
+
+/* Class = "UILabel"; text = "Video"; ObjectID = "FHi-YR-23P"; */
+"FHi-YR-23P.text" = "Video";
+
+/* Class = "UIButton"; configuration.title = "Don't have an account? Register"; ObjectID = "FSi-NI-AiX"; */
+"FSi-NI-AiX.configuration.title" = "Don't have an account? Register";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "FSi-NI-AiX"; */
+"FSi-NI-AiX.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "FAQs"; ObjectID = "FdE-jt-UNx"; */
+"FdE-jt-UNx.normalTitle" = "FAQs";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "Fo2-d4-yuL"; */
+"Fo2-d4-yuL.text" = "Title";
+
+/* Class = "UILabel"; text = "Completed Orders"; ObjectID = "GIc-4n-MrF"; */
+"GIc-4n-MrF.text" = "Completed Orders";
+
+/* Class = "UILabel"; text = "Comfort."; ObjectID = "GhE-Le-gxj"; */
+"GhE-Le-gxj.text" = "Comfort.";
+
+/* Class = "UIButton"; normalTitle = "UPLOAD"; ObjectID = "GjQ-Ip-Eph"; */
+"GjQ-Ip-Eph.normalTitle" = "UPLOAD";
+
+/* Class = "UILabel"; text = "Products"; ObjectID = "H7J-ug-PUJ"; */
+"H7J-ug-PUJ.text" = "Products";
+
+/* Class = "UILabel"; text = "Completed Orders"; ObjectID = "HGh-cH-5tF"; */
+"HGh-cH-5tF.text" = "Completed Orders";
+
+/* Class = "UIButton"; configuration.title = "Register"; ObjectID = "Hjq-6V-9Q3"; */
+"Hjq-6V-9Q3.configuration.title" = "Register";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Hjq-6V-9Q3"; */
+"Hjq-6V-9Q3.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "UPLOAD"; ObjectID = "Hod-7n-f3B"; */
+"Hod-7n-f3B.normalTitle" = "UPLOAD";
+
+/* Class = "UILabel"; text = "Select Video "; ObjectID = "IG1-dr-l1Q"; */
+"IG1-dr-l1Q.text" = "Select Video ";
+
+/* Class = "UILabel"; text = "0.0"; ObjectID = "IN9-hw-hPW"; */
+"IN9-hw-hPW.text" = "0.0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Ihz-BK-d1U"; */
+"Ihz-BK-d1U.text" = "0";
+
+/* Class = "UILabel"; text = "Chat Response Rate"; ObjectID = "J2x-HA-koD"; */
+"J2x-HA-koD.text" = "Chat Response Rate";
+
+/* Class = "UIButton"; normalTitle = "RECORD"; ObjectID = "J8l-E7-FfQ"; */
+"J8l-E7-FfQ.normalTitle" = "RECORD";
+
+/* Class = "UILabel"; text = "-  Maximum 70 mb in size."; ObjectID = "JeS-r9-MbA"; */
+"JeS-r9-MbA.text" = "-  Maximum 70 mb in size.";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "JpV-Uf-upf"; */
+"JpV-Uf-upf.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Positive Feedback"; ObjectID = "Ju5-At-kVj"; */
+"Ju5-At-kVj.text" = "Positive Feedback";
+
+/* Class = "UITextField"; placeholder = "Email Address"; ObjectID = "Khe-Vk-YO8"; */
+"Khe-Vk-YO8.placeholder" = "Email Address";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "LRc-6A-Y2B"; */
+"LRc-6A-Y2B.text" = "Label";
+
+/* Class = "UILabel"; text = "Stream At:"; ObjectID = "MBd-t7-TAU"; */
+"MBd-t7-TAU.text" = "Stream At:";
+
+/* Class = "UILabel"; text = "-  Duration less than one minute."; ObjectID = "Mgt-ZL-5OH"; */
+"Mgt-ZL-5OH.text" = "-  Duration less than one minute.";
+
+/* Class = "UILabel"; text = "Positive Feedback"; ObjectID = "NXL-HO-FPN"; */
+"NXL-HO-FPN.text" = "Positive Feedback";
+
+/* Class = "UILabel"; text = "Register"; ObjectID = "Nh8-an-xbp"; */
+"Nh8-an-xbp.text" = "Register";
+
+/* Class = "UILabel"; text = "Welcome Back Umair"; ObjectID = "Nnf-lC-nNg"; */
+"Nnf-lC-nNg.text" = "Welcome Back Umair";
+
+/* Class = "UILabel"; text = "Connect Facbook:"; ObjectID = "OIG-Rs-Vyu"; */
+"OIG-Rs-Vyu.text" = "Connect Facbook:";
+
+/* Class = "UILabel"; text = "Total Orders"; ObjectID = "PoZ-yi-uin"; */
+"PoZ-yi-uin.text" = "Total Orders";
+
+/* Class = "UILabel"; text = "Orders"; ObjectID = "Q69-sp-uHC"; */
+"Q69-sp-uHC.text" = "Orders";
+
+/* Class = "UILabel"; text = "Delivered"; ObjectID = "R1n-hi-UC4"; */
+"R1n-hi-UC4.text" = "Delivered";
+
+/* Class = "UIButton"; configuration.title = "view all"; ObjectID = "RKO-wj-9aD"; */
+"RKO-wj-9aD.configuration.title" = "view all";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "RKO-wj-9aD"; */
+"RKO-wj-9aD.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "+ BULK UPLOAD"; ObjectID = "RpB-WM-UdG"; */
+"RpB-WM-UdG.normalTitle" = "+ BULK UPLOAD";
+
+/* Class = "UILabel"; text = "experience"; ObjectID = "SAy-uT-ba1"; */
+"SAy-uT-ba1.text" = "experience";
+
+/* Class = "UILabel"; text = "Short Videos"; ObjectID = "SD7-Mg-axJ"; */
+"SD7-Mg-axJ.text" = "Short Videos";
+
+/* Class = "UITextField"; placeholder = "Enter Video Title"; ObjectID = "SZb-I5-Squ"; */
+"SZb-I5-Squ.placeholder" = "Enter Video Title";
+
+/* Class = "UITextField"; placeholder = "Search products"; ObjectID = "T2n-m8-Crh"; */
+"T2n-m8-Crh.placeholder" = "Search products";
+
+/* Class = "UILabel"; text = "Followers"; ObjectID = "TJM-Rf-0Zz"; */
+"TJM-Rf-0Zz.text" = "Followers";
+
+/* Class = "UITabBarItem"; title = "Profile"; ObjectID = "UHm-DM-DyN"; */
+"UHm-DM-DyN.title" = "Profile";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "UQp-Pc-vO3"; */
+"UQp-Pc-vO3.text" = "0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "UWT-bo-9qJ"; */
+"UWT-bo-9qJ.text" = "0";
+
+/* Class = "UIButton"; configuration.title = "Login"; ObjectID = "UgF-0r-p5e"; */
+"UgF-0r-p5e.configuration.title" = "Login";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "UgF-0r-p5e"; */
+"UgF-0r-p5e.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "PKR 300"; ObjectID = "Ugi-Wd-C8I"; */
+"Ugi-Wd-C8I.text" = "PKR 300";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Uxx-fl-5Z2"; */
+"Uxx-fl-5Z2.text" = "0";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "VkF-Dh-xIB"; */
+"VkF-Dh-xIB.text" = "Label";
+
+/* Class = "UILabel"; text = "Connect Youtube:"; ObjectID = "W2P-cp-oKQ"; */
+"W2P-cp-oKQ.text" = "Connect Youtube:";
+
+/* Class = "UILabel"; text = "Ship On Time"; ObjectID = "W3j-MZ-Ts8"; */
+"W3j-MZ-Ts8.text" = "Ship On Time";
+
+/* Class = "UIButton"; configuration.title = "Next"; ObjectID = "Wby-l4-SGu"; */
+"Wby-l4-SGu.configuration.title" = "Next";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Wby-l4-SGu"; */
+"Wby-l4-SGu.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Download Now"; ObjectID = "X91-Nc-BU6"; */
+"X91-Nc-BU6.normalTitle" = "Download Now";
+
+/* Class = "UITextField"; placeholder = "3331234567"; ObjectID = "XLN-0a-uGD"; */
+"XLN-0a-uGD.placeholder" = "3331234567";
+
+/* Class = "UITextField"; placeholder = "Enter Video Description"; ObjectID = "XM8-Sx-IVK"; */
+"XM8-Sx-IVK.placeholder" = "Enter Video Description";
+
+/* Class = "UILabel"; text = "Live"; ObjectID = "XX1-8L-wyV"; */
+"XX1-8L-wyV.text" = "Live";
+
+/* Class = "UILabel"; text = "Don't worry!"; ObjectID = "Xe9-6I-08o"; */
+"Xe9-6I-08o.text" = "Don't worry!";
+
+/* Class = "UIButton"; normalTitle = "NEW"; ObjectID = "XrP-We-kbI"; */
+"XrP-We-kbI.normalTitle" = "NEW";
+
+/* Class = "UILabel"; text = "PKR 3100"; ObjectID = "YNC-52-ZRw"; */
+"YNC-52-ZRw.text" = "PKR 3100";
+
+/* Class = "UILabel"; text = "Chat Response Rate"; ObjectID = "YPF-Nx-TQz"; */
+"YPF-Nx-TQz.text" = "Chat Response Rate";
+
+/* Class = "UILabel"; text = "Description"; ObjectID = "YeR-Fl-9Zq"; */
+"YeR-Fl-9Zq.text" = "Description";
+
+/* Class = "UILabel"; text = "-  Width/Height less than 1280 *720."; ObjectID = "Yw1-Tk-Ic7"; */
+"Yw1-Tk-Ic7.text" = "-  Width/Height less than 1280 *720.";
+
+/* Class = "UITabBarItem"; title = "Home"; ObjectID = "YxH-eP-wv4"; */
+"YxH-eP-wv4.title" = "Home";
+
+/* Class = "UILabel"; text = "PKR 100"; ObjectID = "ZJM-06-EH8"; */
+"ZJM-06-EH8.text" = "PKR 100";
+
+/* Class = "UITabBarItem"; title = "Products"; ObjectID = "ZU6-sm-o7X"; */
+"ZU6-sm-o7X.title" = "Products";
+
+/* Class = "UILabel"; text = "Cencelled"; ObjectID = "a2b-3n-ady"; */
+"a2b-3n-ady.text" = "Cencelled";
+
+/* Class = "UILabel"; text = "Shop."; ObjectID = "aAZ-5f-aSD"; */
+"aAZ-5f-aSD.text" = "Shop.";
+
+/* Class = "UILabel"; text = "Video"; ObjectID = "anw-GR-bhB"; */
+"anw-GR-bhB.text" = "Video";
+
+/* Class = "UILabel"; text = "Stream At:"; ObjectID = "bra-bh-K1a"; */
+"bra-bh-K1a.text" = "Stream At:";
+
+/* Class = "UILabel"; text = "Order ID #"; ObjectID = "cQi-b7-bIw"; */
+"cQi-b7-bIw.text" = "Order ID #";
+
+/* Class = "UILabel"; text = "Product Show"; ObjectID = "d3a-nN-PGO"; */
+"d3a-nN-PGO.text" = "Product Show";
+
+/* Class = "UIButton"; normalTitle = "Account Settings"; ObjectID = "dUl-Yy-AzJ"; */
+"dUl-Yy-AzJ.normalTitle" = "Account Settings";
+
+/* Class = "UILabel"; text = "Umair"; ObjectID = "dyB-QR-Jgc"; */
+"dyB-QR-Jgc.text" = "Umair";
+
+/* Class = "UITabBarItem"; title = "Inbox"; ObjectID = "fa7-DG-BUm"; */
+"fa7-DG-BUm.title" = "Inbox";
+
+/* Class = "UITextField"; placeholder = "Email Address"; ObjectID = "fke-Hb-ahX"; */
+"fke-Hb-ahX.placeholder" = "Email Address";
+
+/* Class = "UIButton"; configuration.title = "Send email"; ObjectID = "fnL-Ei-TLg"; */
+"fnL-Ei-TLg.configuration.title" = "Send email";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "fnL-Ei-TLg"; */
+"fnL-Ei-TLg.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Select Video Thumbnail"; ObjectID = "gCc-hU-eCY"; */
+"gCc-hU-eCY.text" = "Select Video Thumbnail";
+
+/* Class = "UILabel"; text = "Live"; ObjectID = "gkt-mJ-ClG"; */
+"gkt-mJ-ClG.text" = "Live";
+
+/* Class = "UILabel"; text = "PKR 220"; ObjectID = "h5T-6h-aUX"; */
+"h5T-6h-aUX.text" = "PKR 220";
+
+/* Class = "UITextField"; placeholder = "Enter Video Title"; ObjectID = "hjc-6d-9DK"; */
+"hjc-6d-9DK.placeholder" = "Enter Video Title";
+
+/* Class = "UITabBarItem"; title = "Orders"; ObjectID = "hkP-hm-u7b"; */
+"hkP-hm-u7b.title" = "Orders";
+
+/* Class = "UIButton"; configuration.title = "Forget Password"; ObjectID = "iFE-4d-LNQ"; */
+"iFE-4d-LNQ.configuration.title" = "Forget Password";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "iFE-4d-LNQ"; */
+"iFE-4d-LNQ.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "0.0"; ObjectID = "iXW-9p-rg3"; */
+"iXW-9p-rg3.text" = "0.0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "ii1-UC-3IM"; */
+"ii1-UC-3IM.text" = "0";
+
+/* Class = "UIButton"; normalTitle = "Invite Friends"; ObjectID = "jzB-zD-jY5"; */
+"jzB-zD-jY5.normalTitle" = "Invite Friends";
+
+/* Class = "UITextField"; placeholder = "Confirm Password"; ObjectID = "kA9-ox-u8k"; */
+"kA9-ox-u8k.placeholder" = "Confirm Password";
+
+/* Class = "UIButton"; normalTitle = "Privacy Policy"; ObjectID = "lch-Fl-nef"; */
+"lch-Fl-nef.normalTitle" = "Privacy Policy";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "lpp-vr-hj3"; */
+"lpp-vr-hj3.text" = "Title";
+
+/* Class = "UILabel"; text = "Followers"; ObjectID = "mzM-nz-dP8"; */
+"mzM-nz-dP8.text" = "Followers";
+
+/* Class = "UIButton"; normalTitle = "BULK OPERATIONS"; ObjectID = "o4A-A2-in5"; */
+"o4A-A2-in5.normalTitle" = "BULK OPERATIONS";
+
+/* Class = "UIButton"; normalTitle = "Help Center"; ObjectID = "ph4-dj-fPE"; */
+"ph4-dj-fPE.normalTitle" = "Help Center";
+
+/* Class = "UILabel"; text = "Live"; ObjectID = "pt1-gt-Nzq"; */
+"pt1-gt-Nzq.text" = "Live";
+
+/* Class = "UIButton"; configuration.title = " Have an account? Login"; ObjectID = "pu7-4Y-Z4O"; */
+"pu7-4Y-Z4O.configuration.title" = " Have an account? Login";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "pu7-4Y-Z4O"; */
+"pu7-4Y-Z4O.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Product Show"; ObjectID = "pyu-c8-o48"; */
+"pyu-c8-o48.text" = "Product Show";
+
+/* Class = "UILabel"; text = "Connect Youtube:"; ObjectID = "rQT-gX-I8O"; */
+"rQT-gX-I8O.text" = "Connect Youtube:";
+
+/* Class = "UIButton"; configuration.title = "view all"; ObjectID = "rZ0-Qq-LOn"; */
+"rZ0-Qq-LOn.configuration.title" = "view all";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "rZ0-Qq-LOn"; */
+"rZ0-Qq-LOn.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Note:"; ObjectID = "raQ-IC-Gvw"; */
+"raQ-IC-Gvw.text" = "Note:";
+
+/* Class = "UIButton"; normalTitle = "RECORD"; ObjectID = "raw-Sr-0Cb"; */
+"raw-Sr-0Cb.normalTitle" = "RECORD";
+
+/* Class = "UIButton"; normalTitle = "Upload Video"; ObjectID = "re6-AV-TpR"; */
+"re6-AV-TpR.normalTitle" = "Upload Video";
+
+/* Class = "UILabel"; text = "Confirmed"; ObjectID = "sg4-tz-iKz"; */
+"sg4-tz-iKz.text" = "Confirmed";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "sw0-42-IXh"; */
+"sw0-42-IXh.text" = "0";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "szs-Da-Vnm"; */
+"szs-Da-Vnm.text" = "Label";
+
+/* Class = "UITextField"; placeholder = "Enter Full Name"; ObjectID = "tWv-0S-sSV"; */
+"tWv-0S-sSV.placeholder" = "Enter Full Name";
+
+/* Class = "UILabel"; text = "Qty"; ObjectID = "ta5-x5-3rX"; */
+"ta5-x5-3rX.text" = "Qty";
+
+/* Class = "UILabel"; text = "Enjoy our redefined shopping "; ObjectID = "trH-fF-1HV"; */
+"trH-fF-1HV.text" = "Enjoy our redefined shopping ";
+
+/* Class = "UILabel"; text = "Live"; ObjectID = "u4M-fd-OA4"; */
+"u4M-fd-OA4.text" = "Live";
+
+/* Class = "UILabel"; text = "InActive"; ObjectID = "u6n-nf-29j"; */
+"u6n-nf-29j.text" = "InActive";
+
+/* Class = "UIButton"; normalTitle = "SELECT PRODUCTS"; ObjectID = "uLI-hS-pEZ"; */
+"uLI-hS-pEZ.normalTitle" = "SELECT PRODUCTS";
+
+/* Class = "UILabel"; text = "New"; ObjectID = "ua6-zX-9Om"; */
+"ua6-zX-9Om.text" = "New";
+
+/* Class = "UIButton"; normalTitle = "Video Management"; ObjectID = "we9-OM-Le4"; */
+"we9-OM-Le4.normalTitle" = "Video Management";
+
+/* Class = "UILabel"; text = "0.0"; ObjectID = "wks-Ft-bxT"; */
+"wks-Ft-bxT.text" = "0.0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "wmM-cn-Gur"; */
+"wmM-cn-Gur.text" = "0";
+
+/* Class = "UILabel"; text = "Select Video Thumbnail"; ObjectID = "woi-TM-ybS"; */
+"woi-TM-ybS.text" = "Select Video Thumbnail";
+
+/* Class = "UIButton"; normalTitle = "+ ADD A NEW"; ObjectID = "xeZ-qb-oFW"; */
+"xeZ-qb-oFW.normalTitle" = "+ ADD A NEW";
+
+/* Class = "UILabel"; text = "Record a short video that is:"; ObjectID = "xew-AR-D3j"; */
+"xew-AR-D3j.text" = "Record a short video that is:";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "xnu-Vf-5ba"; */
+"xnu-Vf-5ba.text" = "Label";
+
+/* Class = "UIButton"; configuration.title = "Register"; ObjectID = "xqb-Zw-jy5"; */
+"xqb-Zw-jy5.configuration.title" = "Register";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "xqb-Zw-jy5"; */
+"xqb-Zw-jy5.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Pin description text on live video"; ObjectID = "zGn-hY-ugp"; */
+"zGn-hY-ugp.text" = "Pin description text on live video";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "zL0-hR-bsp"; */
+"zL0-hR-bsp.text" = "0";
+
+/* Class = "UILabel"; text = "9461-988938-2491"; ObjectID = "zSs-jk-81h"; */
+"zSs-jk-81h.text" = "9461-988938-2491";
+
+/* Class = "UILabel"; text = "Pin description text on live video"; ObjectID = "zes-Gd-H3j"; */
+"zes-Gd-H3j.text" = "Pin description text on live video";
+
+/* Class = "UITextField"; placeholder = "Enter Video Description"; ObjectID = "znc-fx-vt5"; */
+"znc-fx-vt5.placeholder" = "Enter Video Description";

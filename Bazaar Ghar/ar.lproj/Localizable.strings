@@ -1,0 +1,346 @@
+
+"shop" = "محل";
+"comfort" = "راحة";
+"home" = "بيت";
+"enjoy_our_redefined" = "استمتع بالتسوق المعاد تعريفه";
+"experience" = "خبرة";
+"login" = "تسجيل الدخول";
+"register" = "يسجل";
+
+
+
+// login page
+// login page
+
+"welcom_back" = "مرحبًا بعودتك";
+"email_address" = "عنوان البريد الإلكتروني";
+"password" = "كلمة المرور";
+"forget_password" = "هل نسيت كلمة السر";
+"or" = "أو";
+"don't_have_account" = "ليس لديك حساب؟ يسجل";
+"login" = "تسجيل الدخول";
+
+
+
+// sign up page
+// sign up page
+
+
+"register" = "يسجل";
+"enter_full_name" = "أدخل الاسم الكامل";
+"email_address" = "عنوان البريد الإلكتروني";
+"password" = "كلمة المرور";
+"confirm_password" = "تأكيد كلمة المرور";
+"have_an_account" = "هل لديك حساب؟ تسجيل الدخول";
+
+
+//forgetpassword
+
+"forgetpassword" = "نسيت كلمة المرور";
+"dontworry" = "لا تقلق!";
+"justenteremail" = "ما عليك سوى إدخال عناوين بريدك الإلكتروني، إذا كان بريدك الإلكتروني مسجلاً لدينا، فسنرسل إليك رابطًا لإعادة تعيين كلمة المرور الخاصة بك.";
+"emailaddress" = "عنوان البريد الإلكتروني";
+"sendemail" = "ارسل بريد الكتروني";
+
+//forgetpassword
+
+
+
+//homepage
+"videoondemand" = "الفيديو حسب الطلب";
+
+"live" = "يعيش";
+"followers" = "متابعون";
+"colmpletedorders" = "الطلبات المكتملة";
+"totalorders" = "إجمالي الطلبات";
+"shipontime" = "السفينة في الوقت المحدد";
+"positivefeedback" = "ردود الفعل الإيجابية";
+"chatresponserate" = "معدل استجابة الدردشة";
+"orders" = "طلبات";
+"viewall" = "عرض الكل";
+"new" = "جديد";
+"confirmed" = "مؤكد";
+"delivered" = "تم التوصيل";
+"cancelled" = "ألغيت";
+"video" = "فيديو";
+"record" = "سِجِلّ";
+"golive" = "ابدأ البث المباشر";
+"products" = "منتجات";
+"Bulkupload" = "قالب التحميل المجمع";
+"downloadnow" = "التحميل الان";
+"addanew" = "+ إضافة جديد";
+"bulkupload" = "+ تحميل بالجملة";
+"home" = "بيت";
+
+
+//homepage
+
+
+
+//Orderpage
+"orderid" = "رقم التعريف الخاص بالطلب #";
+
+"allorders" = "جميع الطلبات";
+"deliverycharges" = "30 روبية باكستانية رسوم التوصيل";
+
+
+//orderpage
+
+
+
+//productVC
+"searchproduct" = "البحث عن المنتجات";
+
+    "allproduct" = "جميع المنتجات";
+
+"+addnewproduct" = "+ إضافة منتج جديد";
+"bulkoperation" = "العمليات السائبة";
+
+//productVC
+
+//inboxPage
+"search" = "يبحث";
+
+//inboxPage
+
+
+//profile
+"videomanagement" = "إدارة الفيديو";
+"accountsetting" = "إعدادت الحساب";
+"helpcenter" = "مركز المساعدة";
+"invitefriends"= "ادعو أصدقاء";
+"termsandconditions"= "الأحكام والشروط";
+"faqs"= "الأسئلة الشائعة";
+"aboutus"= "معلومات عنا";
+
+"privacypolicy"= "سياسة الخصوصية";
+"contactus"= "اتصل بنا";
+"language" = "لغة";
+"logout"= "تسجيل خروج";
+"profile"= "حساب تعريفي";
+"versionname"= "اسم الإصدار 4.0.4";
+"deleteaccount"= "حذف الحساب";
+
+//profile
+
+//videoManagementpage
+"allvideos" = "جميع مقاطع الفيديو";
+"uploadnewvideo" = "تحميل مقاطع فيديو جديدة";
+"searchvideo" = "بحث في مقاطع الفيديو";
+"updatefacbookview" = "تحديث مشاهدات الفيسبوك";
+
+//videoManagementpage
+
+//userDetail
+"userdetail" = "تفاصيل المستخدم";
+"enterfullname" = "أدخل الاسم الكامل";
+"emailaddress" = "عنوان البريد الإلكتروني";
+"password" = "كلمة المرور";
+"confirmpassword" = "تأكيد كلمة المرور";
+"update" = "تحديث";
+
+//userDetail
+
+//BankDetail
+"bankdetail"= "التفاصيل المصرفية";
+
+"accounttitle"= "عنوان الحساب";
+"accountnumber"= "رقم حساب";
+"cnicnumber"= "رقم كنيك";
+"uploadyourcnic"= "تحميل صورة CNIC";
+"front"= "أمام";
+"back"= "خلف";
+"uploadimage"= "تحميل الصور";
+
+
+//BankDetail
+
+//storeDetail
+"storedetail" = "تفاصيل المتجر";
+"selectimage" = "حدد الصور";
+"requireddimension" = "البعد المطلوب : العرض = 1200 , الارتفاع = 400";
+"brandname" = "أدخل اسم العلامة التجارية";
+"branddescription" = "أدخل وصف العلامة التجارية";
+
+"enterbrandaddress" = "أدخل عنوان العلامة التجارية";
+"selectcity" = "اختر مدينة";
+"updatestore" = "تحديث المتجر";
+"createstore"= "إنشاء متجر";
+
+
+//storeDetail
+
+//InviteFriend
+
+"invitefriend" = "ادعو أصدقاء";
+"pleaseshare" = "يرجى مشاركة رمز الإحالة الخاص بك مع أصدقائك وعائلتك. سوف تحصل على مكافأة مقابل كل طلب عندما يستخدمون رمز الإحالة الخاص بك.";
+"copy" = "ينسخ";
+
+
+
+//InviteFriend
+
+//Bulk Operations
+"operation" = "عمليات";
+"qty" = "الكمية";
+
+//Bulk Operations
+
+//operationPage
+
+"category" = "فئة:";
+"rootcategory" = "فئة الجذر";
+"subcategory" = "تصنيف فرعي";
+"productcategory" = "فئة المنتج";
+"productstatus"= "حالة المنتج";
+"nochange"= "لا تغيير";
+"inactive"= "غير نشط";
+"active"= "نشيط";
+"apply"= "يتقدم";
+
+
+
+//operationPage
+
+//OrderDetailpage
+"pleaseselectshippment"= "الرجاء تحديد نوع الشحن";
+"byseller"= "بواسطة البائع";
+"Leopard"= "فهد";
+"tcs"= "Tcs";
+"cancel"= "يلغي";
+"confirm"= "يتأكد";
+"shiporder"= "سفينة النظام";
+"downloadshipping"= "تحميل معلومات الشحن";
+
+
+//OrderDetailpage
+
+
+//singleproductpage
+"price"= "سعر";
+"saleprice"= "سعر البيع";
+"galleryimage"= "معرض الصور";
+"Productvideo"= "فيديو المنتج";
+"variation"= "الاختلافات";
+"addnewvariant"= "إضافة متغيرات جديدة";
+
+
+//singleproductpage
+
+
+//productfilterPage
+"productfilteroption"= "خيارات تصفية المنتج";
+"productname"= "اسم المنتج";
+"enterproducttitle"= "أدخل عنوان المنتج";
+"selectsaleoption"= "حدد خيار البيع";
+"onregularprice"= "بالسعر العادي";
+"onsaleprice"= "على سعر البيع";
+"selectactiveoption"= "حدد الخيار النشط";
+"search"= "يبحث";
+//productfilterPage
+
+
+//selectproductpage
+"selectproducts"= "حدد المنتجات";
+"searchproduct"= "البحث عن المنتجات";
+"showcase"= "عرض";
+"next"= "التالي";
+
+//selectproductpage
+
+
+
+
+//addproduct
+"addnewproduct" = "إضافة منتج جديد";
+"basicproductinformation" = "معلومات المنتج الأساسية";
+"title" = "عنوان";
+"ptitle" = "عنوان المنتج";
+
+"addproducttitle" = "أضف عنوان المنتج الخاص بك";
+"continue" = "يكمل";
+"description"= "وصف";
+"insertproductdescription"= "أدخل وصف المنتج";
+"sku"= "رمز التخزين التعريفي";
+"providesku"= "توفير كود التخزين التعريفي";
+"price"= "السعر (روبية باكستانية)";
+"Weight"= "الوزن (كجم)";
+"specification"= "تخصيص";
+"rootcategory"= "فئة الجذر";
+"homelifestyle"= "المنزل ونمط الحياة";
+"subcategory"= "تصنيف فرعي";
+"giftset"= "مجموعة هدية";
+"productcategory"= "فئة المنتج";
+"selectproductcategory" = "حدد فئة المنتج";
+
+"enableprice"= "تمكين سعر البيع";
+
+"quantity"= "كمية";
+
+"variations"= "الاختلافات";
+
+"add" = "+ أضف";
+
+"addvalue" = "إضافة قيمة";
+
+"ram"= "كبش";
+
+"storage"= "تخزين";
+
+"size"= "مقاس";
+
+"color"= "لون";
+
+"productimage"= "فيديو المنتج";
+"mainimage"= "الصورة الرئيسية";
+
+
+
+"save"= "يحفظ";
+"galleryimage"= "معرض الصور";
+
+
+
+
+
+//AddProductPage
+
+
+//addproduct
+
+
+
+//recordVC
+"shortvideos" = "فيديوهات قصيرة";
+"upload" = "رفع";
+"note" = "ملحوظة:";
+"recordashortvideo" = "سجل مقطع فيديو قصيرًا وهو:";
+"maximun70mb" = "- الحجم الأقصى 70 ميجا بايت.";
+"widthheightless" = "- العرض/الارتفاع أقل من 1280*720.";
+"durationless" = "- المدة أقل من دقيقة واحدة.";
+
+//recordVC
+
+//GO Live
+"productshow" = "عرض المنتج";
+"title" = "عنوان";
+"entervideotitle" = "أدخل عنوان الفيديو";
+"description" = "وصف";
+"entervideodescription" = "أدخل وصف الفيديو";
+"pindescription" = "تثبيت نص الوصف على الفيديو المباشر";
+"selectthumbnail" = "حدد صورة مصغرة للفيديو";
+"streamat" = "تيار في:";
+"connectfacebook" = "ربط الفيسبوك:";
+"connectyoutube" = "ربط يوتيوب:";
+"selectproduct" = "اختر المنتجات";
+"next" = "التالي";
+
+
+//GO Live
+
+//upload_VC
+"selectvideo" = "حدد فيديو";
+"uploadvideo" = "رفع فيديو";
+
+//Upload_VC
+

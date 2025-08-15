@@ -1,0 +1,376 @@
+ 
+
+
+
+
+
+ "shop" = "Shop";
+ "comfort" = "Comfort";
+ "home" = "Home";
+ "enjoy_our_redefined" = "Enjoy our redifined shopping";
+ "experience" = "experience";
+ "login" = "Login";
+ "register" = "Register";
+
+
+ // login page
+
+ "welcom_back" = "Welcome Back";
+ "email_address" = "Email Address";
+ "password" = "Password";
+ "forget_password" = "Forgot Password";
+ "or" = "or";
+ "don't_have_account" = "Don't have an account? Register";
+ "login" = "Login";
+ // login page
+
+
+ // sign up page
+ 
+
+
+ "register" = "Register";
+ "enter_full_name" = "Enter Full Name";
+ "email_address" = "Email Address";
+ "password" = "Password";
+ "confirm_password" = "Confirm Password";
+ "have_an_account" = "Have an account? Login";
+
+// sign up page
+
+ //forgetpassword
+
+ "forgetpassword" = "Forget Password";
+ "dontworry" = "Don't Worry! ";
+ "justenteremail" = "Just enter your email addresss, if your email is registered with us we will send you a link to reset your password.";
+ "emailaddress" = "Email Address";
+ "sendemail" = "Send Email";
+
+ //forgetpassword
+
+ //homepage
+"videoondemand" = "Call Requests";
+
+ "live" = "Live";
+ "followers" = "Store Followers";
+ "colmpletedorders" = "Completed Orders";
+ "totalorders" = "Total Orders";
+ "shipontime" = "Ship On Time";
+ "positivefeedback" = "Positive Feedback";
+ "chatresponserate" = "Chat Response";
+ "orders" = "Orders";
+ "viewall" = "View all";
+ "new" = "New";
+ "confirmed" = "Confirmed";
+ "delivered" = "Delivered";
+ "cancelled" = "Cancelled";
+ "video" = "Video";
+ "record" = "RECORD";
+ "golive" = "GO LIVE";
+ "products" = "Products";
+ "Bulkupload" = "Bulk Upload Template";
+ "downloadnow" = "Download Now";
+ "addanew" = "+ ADD A NEW";
+ "bulkupload" = "+ BULK UPLOAD";
+ "home" = "Home";
+
+
+ //homepage
+
+//Orderpage
+
+"allorders" = "All Orders";
+"orderid" = "Order ID #";
+
+"deliverycharges" = "SAR 30 Delivery Charges";
+
+
+//orderpage
+
+
+//productVC
+
+"searchproduct" = "Search Products";
+
+"allproduct" = "All Products";
+
+"+addnewproduct" = "+ Add New Product";
+"bulkoperation" = "BULK OPERATIONS";
+
+//productVC
+
+//inboxPage
+"search" = "Search";
+
+//inboxPage
+
+
+
+ //profile
+
+ "videomanagement" = "Video Management";
+ "accountsetting" = "Account Settings";
+ "helpcenter" = "Help Center";
+ "invitefriends"= "Invite Friends";
+ "termsandconditions"= "Terms and Conditions";
+ "faqs"= "FAQS";
+"aboutus"= "About Us";
+
+ "privacypolicy"= "Privacy Policy";
+ "contactus"= "Contact Us";
+ "language" = "Change Language";
+ "profile"= "Profile";
+ "logout"= "Logout";
+ "versionname"= "Version Name 4.0.4";
+ "deleteaccount"= "Delete Account";
+
+
+ //profile
+
+//videoManagementpage
+"allvideos" = "All Videos";
+"uploadnewvideo" = "Upload New Videos";
+"searchvideo" = "Search videos";
+"updatefacbookview" = "UPDATE FACEBOOK VIEWS";
+
+//videoManagementpage
+
+//userDetail
+"userdetail" = "User Detail";
+"enterfullname" = "Enter Full Name";
+"emailaddress" = "Email Address";
+"password" = "Password";
+"confirmpassword" = "Confirm Password";
+"update" = "Update";
+
+//userDetail
+
+//BankDetail
+"bankdetail"= "Bank Details";
+"accounttitle"= "Account Title";
+"accountnumber"= "Account Number";
+"cnicnumber"= "CNIC Number";
+"uploadyourcnic"= "Upload CNIC Photo";
+"front"= "Front";
+"back"= "Back";
+"uploadimage"= "Upload Image";
+
+
+//BankDetail
+
+//storeDetail
+"storedetail" = "Store Detail";
+"selectimage" = "Select Images";
+"requireddimension" = "Required dimension : width = 1200 , height = 400";
+"brandname" = "Enter Brand Name";
+"branddescription" = "Enter Brand Description";
+
+"enterbrandaddress" = "Enter Brand Address";
+"selectcity" = "Select City";
+"updatestore" = "Update Store";
+"createstore"= "Create Store";
+
+//storeDetail
+
+//InviteFriend
+
+"invitefriend" = "Invite Friends";
+"pleaseshare" = "PLease Share your Referral code with your friends and family.You will get a reward against each order when they use your referral code.";
+"copy" = "copy";
+
+
+
+//InviteFriend
+
+
+
+//Bulk Operations
+"operation" = "OPERARTIONS";
+"qty" = "QTY";
+
+//Bulk Operations
+
+
+//operationPage
+
+"category" = "Category:";
+"rootcategory" = "Root Category";
+"subcategory" = "Sub Category";
+"productcategory" = "Product Category";
+"productstatus"= "Product Status";
+"nochange"= "No Change";
+"inactive"= "InActive";
+"active"= "Active";
+"apply"= "APPLY";
+
+//operationPage
+
+
+//OrderDetailpage
+"pleaseselectshippment"= "Please Select Shippment Type";
+"byseller"= "By Seller";
+"Leopard"= "Leopard";
+"tcs"= "Tcs";
+"cancel"= "Cancel";
+"confirm"= "Confirm";
+"shiporder"= "Ship Order";
+"downloadshipping"= "Download Shipping Information";
+
+
+//OrderDetailpage
+
+
+//singleproductpage
+"price"= "Price";
+"saleprice"= "Sale Price";
+"galleryimage"= "Gallery Image";
+"Productvideo"= "Product Video";
+"variation"= "Varaitions";
+"addnewvariant"= "Add New Variants";
+
+
+//singleproductpage
+
+
+
+//productfilterPage
+"productfilteroption"= "Product Filter Options";
+"productname"= "Product Name";
+"enterproducttitle"= "Enter Product Title";
+"selectsaleoption"= "Selct Sale Option";
+"onregularprice"= "On Regular Price";
+"onsaleprice"= "On Sale Price";
+"selectactiveoption"= "Select Active Option";
+
+"search"= "SEARCH";
+
+
+
+//productfilterPage
+
+
+
+//selectproductpage
+"selectproducts"= "Select Products";
+"searchproduct"= "Search Products";
+"showcase"= "Show Case";
+"next"= "Next";
+
+
+
+//selectproductpage
+
+
+
+//addproduct
+"addnewproduct" = "Add New Product";
+"basicproductinformation" = "Basic Product Information";
+"addproducttitle" = "Add your Product Title";
+
+"description"= "Description";
+"insertproductdescription"= "Insert Product Description";
+"sku"= "Sku";
+"providesku"= "provide sku";
+"active" = "Active";
+"inactive"= "InActive";
+"price"= "Price(SAR)";
+"pWeight"= "Weight(g)";
+
+"specification"= "Specification";
+"rootcategory"= "Root Category";
+"homelifestyle"= "Home&Lifestyle";
+"subcategory"= "Sub Category";
+"giftset"= "Gift Set";
+"productcategory"= "Product Category";
+"selectproductcategory" = "Select Product Category";
+"enableprice"= "Enable Sale Price";
+"quantity"= "Quantity";
+"variations"= "Variations";
+
+"add" = "+ Add";
+
+"addvalue" = "Add Value";
+
+"ram"= "ram";
+
+"storage"= "storage";
+
+"size"= "size";
+
+"color"= "color";
+
+"productimage"= "Product Image";
+"mainimage"= "Main Image";
+"Productimage"= "Product Video";
+"save"= "Save";
+"galleryimage"= "Gallery Image";
+
+
+
+//addproduct
+
+
+//recordVC
+"shortvideos" = "Short Videos";
+"upload" = "UPLOAD";
+"note" = "Note:";
+"recordashortvideo" = "Record a short video that is:";
+"maximun70mb" = "-  Maximum 70MB in size.";
+"widthheightless" = "-  Width/Height less than 1280 *720.";
+"durationless" = "-  Duration less than one minute.";
+
+
+//recordVC
+
+//GO Live
+"productshow" = "Product Show";
+"title" = "Title";
+"ptitle" = "Product Title";
+
+
+"entervideotitle" = "Enter Video Title";
+"description" = "Description";
+"entervideodescription" = "Enter Video Description";
+"pindescription" = "Pin description text on live video";
+"selectthumbnail" = "Select Video Thumbnail";
+"streamat" = "stream At:";
+"connectfacebook" = "Connect Facebook:";
+"connectyoutube" = "Connect youtube:";
+"selectproduct" = "Select Products";
+"next" = "Next";
+
+
+//GO Live 
+
+
+//upload_VC
+"selectvideo" = "Select Video";
+"uploadvideo" = "Upload Video";
+
+//Upload_VC
+
+
+//AddProductPage
+
+"addnewproduct" = "Add New Product";
+"producttitle" = "Add your Product Title";
+"description" = "Description";
+"enterdescription" = "Enter Description";
+"sku" = "Sku";
+"productsku" = "Product Sku";
+"price" = "Price";
+"Weight" = "Weight";
+"specification" = "Specification";
+"rootcategory" = "Root Category";
+"subcategory" = "Sub Category";
+"productcategory" = "Product Category";
+"continue" = "Continue";
+"enablesaleprice" = "Enable Sale Price";
+"quantity" = "Quantity";
+"saleprice" = "Sale Price";
+"productimage" = "Product Video";
+"mainimage" = "Main Image";
+"galleryimage" = "Gallery Image";
+"save" = "SAVE";
+
+//AddProductPage

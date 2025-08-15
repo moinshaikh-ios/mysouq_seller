@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "2C8CDAF9-D1CC-4B1E-B74B-E4B61EAAE4AD"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D5C87591-BE97-4F4B-B28A-05ABAC2C7933"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Bazaar Ghar/View Controllers/BankDetail_VC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "304"
+            endingLineNumber = "304"
+            landmarkName = "updatebankdetailapi(id:bankName:cnic_no:bankAccountTitle:bankAccountNumber:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "D5C87591-BE97-4F4B-B28A-05ABAC2C7933 - 3d22f10606d9b83b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.BankDetailsResponse&gt;) -&gt; () in Bazaar_Ghar.BankDetail_VC.updatebankdetailapi(id: Swift.String, bankName: Swift.String, cnic_no: Swift.String, bankAccountTitle: Swift.String, bankAccountNumber: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/umair/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/BankDetail_VC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "304"
+                  endingLineNumber = "304"
+                  offsetFromSymbolStart = "64">
+               </Location>
+               <Location
+                  uuid = "D5C87591-BE97-4F4B-B28A-05ABAC2C7933 - 3d22f10606d9b83b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.BankDetailsResponse&gt;) -&gt; () in Bazaar_Ghar.BankDetail_VC.updatebankdetailapi(id: Swift.String, bankName: Swift.String, cnic_no: Swift.String, bankAccountTitle: Swift.String, bankAccountNumber: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/umair/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/BankDetail_VC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "304"
+                  endingLineNumber = "304"
+                  offsetFromSymbolStart = "62">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "473134A2-CFF2-4C14-8FC3-F8A07292339A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Bazaar Ghar/View Controllers/EditProductViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "310"
+            endingLineNumber = "310"
+            landmarkName = "editproductdetail(productid:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "473134A2-CFF2-4C14-8FC3-F8A07292339A - 552a695401e8b95c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.ProductResult&gt;) -&gt; () in Bazaar_Ghar.EditProductViewController.editproductdetail(productid: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/umair/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/EditProductViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "310"
+                  endingLineNumber = "310"
+                  offsetFromSymbolStart = "5216">
+               </Location>
+               <Location
+                  uuid = "473134A2-CFF2-4C14-8FC3-F8A07292339A - 552a695401e8b95c"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.ProductResult&gt;) -&gt; () in Bazaar_Ghar.EditProductViewController.editproductdetail(productid: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/umair/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/EditProductViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "310"
+                  endingLineNumber = "310"
+                  offsetFromSymbolStart = "5604">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D486F556-8053-4F92-894A-F4746376CFC2"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Bazaar Ghar/View Controllers/Singleproduct_VC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "295"
+            endingLineNumber = "295"
+            landmarkName = "singleproductdetailapi(productid:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "D486F556-8053-4F92-894A-F4746376CFC2 - f5ee0704cd96818e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.ProductResult&gt;) -&gt; () in Bazaar_Ghar.Singleproduct_VC.singleproductdetailapi(productid: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/umair/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/Singleproduct_VC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "295"
+                  endingLineNumber = "295"
+                  offsetFromSymbolStart = "8460">
+               </Location>
+               <Location
+                  uuid = "D486F556-8053-4F92-894A-F4746376CFC2 - f5ee0704cd96818e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.ProductResult&gt;) -&gt; () in Bazaar_Ghar.Singleproduct_VC.singleproductdetailapi(productid: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/umair/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/Singleproduct_VC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "295"
+                  endingLineNumber = "295"
+                  offsetFromSymbolStart = "5168">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

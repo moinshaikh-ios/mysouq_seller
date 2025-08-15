@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "03788CC8-C239-4C91-943B-1CBF7AC2D1D9"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "4F0BE801-EBDA-418A-B7A4-68EA9633227A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Bazaar Ghar/View Controllers/ChatViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "72"
+            endingLineNumber = "72"
+            landmarkName = "connectSocket()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "4F0BE801-EBDA-418A-B7A4-68EA9633227A - 6712f3c96107ade7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Array&lt;Any&gt;, SocketIO.SocketAckEmitter) -&gt; () in static Bazaar_Ghar.SocketIOManager.connectSocket() -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tms/Downloads/Bazaar%20Ghar%20Seller%209/Bazaar%20Ghar/View%20Controllers/ChatViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "1616">
+               </Location>
+               <Location
+                  uuid = "4F0BE801-EBDA-418A-B7A4-68EA9633227A - bee3043168d42e5b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #2 (Swift.Array&lt;Any&gt;, SocketIO.SocketAckEmitter) -&gt; () in closure #1 (Swift.Array&lt;Any&gt;, SocketIO.SocketAckEmitter) -&gt; () in static Bazaar_Ghar.SocketIOManager.connectSocket() -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tms/Downloads/Bazaar%20Ghar%20Seller%209/Bazaar%20Ghar/View%20Controllers/ChatViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "73"
+                  endingLineNumber = "73"
+                  offsetFromSymbolStart = "188">
+               </Location>
+               <Location
+                  uuid = "4F0BE801-EBDA-418A-B7A4-68EA9633227A - 9f7da233751c987d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Array&lt;Any&gt;, SocketIO.SocketAckEmitter) -&gt; () in closure #1 (Swift.Array&lt;Any&gt;, SocketIO.SocketAckEmitter) -&gt; () in static Bazaar_Ghar.SocketIOManager.connectSocket() -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/tms/Downloads/Bazaar%20Ghar%20Seller%209/Bazaar%20Ghar/View%20Controllers/ChatViewController.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "72"
+                  endingLineNumber = "72"
+                  offsetFromSymbolStart = "1076">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

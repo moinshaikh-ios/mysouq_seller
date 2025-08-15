@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "4810B506-92EB-4475-BEFF-BF4419C311B6"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3128CEF6-74EE-49AC-BAD6-9CDEADFA374B"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Bazaar Ghar/View Controllers/Signup_Vc.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "40"
+            endingLineNumber = "40"
+            landmarkName = "textFieldDidChange(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "3128CEF6-74EE-49AC-BAD6-9CDEADFA374B - 5cd2415cb7f966dc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.UserData&gt;) -&gt; () in Bazaar_Ghar.Signup_Vc.signup(email: Swift.String, fullname: Swift.String, phone: Swift.String, password: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Desktop/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "405">
+               </Location>
+               <Location
+                  uuid = "3128CEF6-74EE-49AC-BAD6-9CDEADFA374B - 5cd2415cb7f9671e"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.UserData&gt;) -&gt; () in Bazaar_Ghar.Signup_Vc.signup(email: Swift.String, fullname: Swift.String, phone: Swift.String, password: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Desktop/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "40"
+                  endingLineNumber = "40"
+                  offsetFromSymbolStart = "51">
+               </Location>
+               <Location
+                  uuid = "3128CEF6-74EE-49AC-BAD6-9CDEADFA374B - 708b5cc754398"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "40"
+                  endingLineNumber = "40"
+                  offsetFromSymbolStart = "2233">
+               </Location>
+               <Location
+                  uuid = "3128CEF6-74EE-49AC-BAD6-9CDEADFA374B - 708b5cc75435a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "1535">
+               </Location>
+               <Location
+                  uuid = "3128CEF6-74EE-49AC-BAD6-9CDEADFA374B - de1e95c3da5a28c6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller%205/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "1535">
+               </Location>
+               <Location
+                  uuid = "3128CEF6-74EE-49AC-BAD6-9CDEADFA374B - 3eaef3ba3939738a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.textFieldDidChange(__C.UITextField) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "40"
+                  endingLineNumber = "40"
+                  offsetFromSymbolStart = "1238">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "5E401D7A-84F3-49FA-B8CE-561030D9C229"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Bazaar Ghar/View Controllers/Signup_Vc.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "41"
+            endingLineNumber = "41"
+            landmarkName = "textFieldDidChange(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "5E401D7A-84F3-49FA-B8CE-561030D9C229 - 5cd2415cb7f966dc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.UserData&gt;) -&gt; () in Bazaar_Ghar.Signup_Vc.signup(email: Swift.String, fullname: Swift.String, phone: Swift.String, password: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Desktop/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "405">
+               </Location>
+               <Location
+                  uuid = "5E401D7A-84F3-49FA-B8CE-561030D9C229 - 5cd2415cb7f966ff"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.UserData&gt;) -&gt; () in Bazaar_Ghar.Signup_Vc.signup(email: Swift.String, fullname: Swift.String, phone: Swift.String, password: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Desktop/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "112">
+               </Location>
+               <Location
+                  uuid = "5E401D7A-84F3-49FA-B8CE-561030D9C229 - 708b5cc754379"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "41"
+                  endingLineNumber = "41"
+                  offsetFromSymbolStart = "2368">
+               </Location>
+               <Location
+                  uuid = "5E401D7A-84F3-49FA-B8CE-561030D9C229 - 708b5cc75435a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "1535">
+               </Location>
+               <Location
+                  uuid = "5E401D7A-84F3-49FA-B8CE-561030D9C229 - de1e95c3da5a28c6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller%205/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "1535">
+               </Location>
+               <Location
+                  uuid = "5E401D7A-84F3-49FA-B8CE-561030D9C229 - 3eaef3ba393973cc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.textFieldDidChange(__C.UITextField) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "42"
+                  endingLineNumber = "42"
+                  offsetFromSymbolStart = "1244">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Bazaar Ghar/View Controllers/Signup_Vc.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "47"
+            endingLineNumber = "47"
+            landmarkName = "textFieldDidChange2(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B - 5cd2415cb7f9667b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.UserData&gt;) -&gt; () in Bazaar_Ghar.Signup_Vc.signup(email: Swift.String, fullname: Swift.String, phone: Swift.String, password: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Desktop/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "45"
+                  endingLineNumber = "45"
+                  offsetFromSymbolStart = "629">
+               </Location>
+               <Location
+                  uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B - 5f2d62bc682cdcff"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.signup(email: Swift.String, fullname: Swift.String, phone: Swift.String, password: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Desktop/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "59"
+                  endingLineNumber = "59"
+                  offsetFromSymbolStart = "289">
+               </Location>
+               <Location
+                  uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B - 5cd2415cb7f96639"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Bazaar_Ghar.APIResult&lt;Bazaar_Ghar.UserData&gt;) -&gt; () in Bazaar_Ghar.Signup_Vc.signup(email: Swift.String, fullname: Swift.String, phone: Swift.String, password: Swift.String) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Desktop/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "414">
+               </Location>
+               <Location
+                  uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B - 708b5cc7540b7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "4221">
+               </Location>
+               <Location
+                  uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B - 708b5cc7540b7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "2253">
+               </Location>
+               <Location
+                  uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B - de1e95c3da5a2823"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.viewWillAppear(Swift.Bool) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Downloads/Bazaar%20Ghar%20Seller%205/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "2253">
+               </Location>
+               <Location
+                  uuid = "C1BF1CE8-A213-4AFE-8C8A-80EB19EFCC7B - 32328007a0f724ed"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Bazaar_Ghar.Signup_Vc.textFieldDidChange2(__C.UITextField) -&gt; ()"
+                  moduleName = "Bazaar Ghar"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/pc/Documents/GitHub/ios-seller/Bazaar%20Ghar/View%20Controllers/Signup_Vc.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "47"
+                  endingLineNumber = "47"
+                  offsetFromSymbolStart = "1062">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
